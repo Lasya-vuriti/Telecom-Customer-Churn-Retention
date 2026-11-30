@@ -6,7 +6,7 @@ import plotly.graph_objects as go
 from pathlib import Path
 import sys
 
-sys.path.insert(0, str(Path(__file__).parent.parent))
+sys.path.insert(0, str(Path(__file__).parent))
 
 from src.models.predict import load_model_artifacts, predict_single, get_risk_factors, simulate_retention_offer
 
