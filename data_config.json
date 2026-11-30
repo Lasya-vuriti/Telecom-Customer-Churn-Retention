@@ -1,0 +1,67 @@
+{
+  "n_customers": 5000,
+  "seed": 42,
+  "gender_dist": {
+    "Male": 0.5,
+    "Female": 0.5
+  },
+  "senior_citizen_rate": 0.16,
+  "partner_rate": 0.48,
+  "dependents_rate": 0.3,
+  "tenure_range": [
+    1,
+    72
+  ],
+  "tenure_dist": "uniform",
+  "phone_service_rate": 0.9,
+  "multiple_lines_dist": {
+    "Yes": 0.43,
+    "No": 0.47,
+    "No phone service": 0.1
+  },
+  "internet_service_dist": {
+    "DSL": 0.34,
+    "Fiber optic": 0.44,
+    "No": 0.22
+  },
+  "service_rates": {
+    "online_security": 0.28,
+    "online_backup": 0.28,
+    "device_protection": 0.27,
+    "tech_support": 0.28,
+    "streaming_tv": 0.28,
+    "streaming_movies": 0.28
+  },
+  "contract_dist": {
+    "Month-to-month": 0.55,
+    "One year": 0.22,
+    "Two year": 0.23
+  },
+  "paperless_billing_rate": 0.59,
+  "payment_method_dist": {
+    "Electronic check": 0.34,
+    "Mailed check": 0.16,
+    "Bank transfer (automatic)": 0.24,
+    "Credit card (automatic)": 0.26
+  },
+  "monthly_charges_range": [
+    200.0,
+    1500.0
+  ],
+  "total_charges_multiplier_range": [
+    0.5,
+    1.5
+  ],
+  "churn_base_rate": 0.15,
+  "churn_factors": {
+    "month_to_month": 0.25,
+    "one_year": 0.1,
+    "low_tenure": 0.2,
+    "high_charges": 0.15,
+    "fiber_optic": 0.1,
+    "electronic_check": 0.1,
+    "senior_citizen": 0.05,
+    "no_tech_support": 0.05,
+    "high_charges_threshold": 800
+  }
+}
